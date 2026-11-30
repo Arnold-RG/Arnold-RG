@@ -36,7 +36,7 @@ Computer engineer working across software, Linux, data quality, IT support and c
 ## GitHub stats
 
 <div align="center">
-<img src="assets/stats.svg" alt="Arnold-RG public work: 20 public repositories, 0 stars (count as of 29 November 2026), and top languages by bytes as of 13 November 2026" width="840" height="228">
+<img src="assets/stats.svg" alt="Arnold-RG public work: 22 public repositories, 0 stars (count as of 30 November 2026), and top languages by bytes as of 13 November 2026" width="840" height="228">
 </div>
 
 ## Projects
@@ -249,7 +249,7 @@ A curated selection of open, non-Dependabot pull requests on public project repo
 
 <!-- REPO-INDEX:START -->
 
-Every public repository on this account (20), A to Z, with the languages (share of code, from GitHub) and tools (repository topics) each one uses. Updated automatically.
+Every public repository on this account (22), A to Z, with the languages (share of code, from GitHub) and tools (repository topics) each one uses. Updated automatically.
 
 <table>
 <tr>
@@ -309,14 +309,21 @@ Every public repository on this account (20), A to Z, with the languages (share 
 <p><a href="https://github.com/Arnold-RG/elvora">Code</a> · <a href="https://arnold-rg.github.io/elvora/">Live</a></p>
 </td>
 <td width="50%" valign="top">
+<h3><a href="https://github.com/Arnold-RG/fileops-linux">fileops-linux</a></h3>
+<p>An advanced Linux filesystem automation tool designed for Ubuntu, featuring intelligent file classification, automated organization, MIME-type detection, collision prevention, integrity verification, secure file handling, and systemd scheduling.</p>
+<p><b>Languages</b><br>-</p>
+<p><b>Tools</b><br><sub>No topics set yet</sub></p>
+<p><a href="https://github.com/Arnold-RG/fileops-linux">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <h3><a href="https://github.com/Arnold-RG/hamwe">hamwe</a></h3>
 <p>Hamwe Tourism plans full Rwanda tours for small groups, hosted from Kigali.</p>
 <p><b>Languages</b><br><img src="https://img.shields.io/badge/TypeScript%2068%25-3178C6?style=flat-square" alt="TypeScript 68%"> <img src="https://img.shields.io/badge/CSS%2019%25-663399?style=flat-square" alt="CSS 19%"> <img src="https://img.shields.io/badge/JavaScript%2012%25-F7DF1E?style=flat-square" alt="JavaScript 12%"> <img src="https://img.shields.io/badge/HTML%201%25-E34F26?style=flat-square" alt="HTML 1%"></p>
 <p><b>Tools</b><br><img src="https://img.shields.io/badge/github--pages-2b2d42?style=flat-square" alt="github-pages"> <img src="https://img.shields.io/badge/kigali-2b2d42?style=flat-square" alt="kigali"> <img src="https://img.shields.io/badge/rwanda-2b2d42?style=flat-square" alt="rwanda"> <img src="https://img.shields.io/badge/tourism-2b2d42?style=flat-square" alt="tourism"> <img src="https://img.shields.io/badge/typescript-2b2d42?style=flat-square" alt="typescript"> <img src="https://img.shields.io/badge/vite-2b2d42?style=flat-square" alt="vite"></p>
 <p><a href="https://github.com/Arnold-RG/hamwe">Code</a> · <a href="https://arnold-rg.github.io/hamwe/">Live</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Arnold-RG/kingdom-life-krakow">kingdom-life-krakow</a></h3>
 <p>Public English church website for Kingdom Life Krakow. Sunday 12:00 at Hotel Centrum. Open to any browser.</p>
@@ -324,6 +331,8 @@ Every public repository on this account (20), A to Z, with the languages (share 
 <p><b>Tools</b><br><img src="https://img.shields.io/badge/church-2b2d42?style=flat-square" alt="church"> <img src="https://img.shields.io/badge/kingdom--life-2b2d42?style=flat-square" alt="kingdom-life"> <img src="https://img.shields.io/badge/krakow-2b2d42?style=flat-square" alt="krakow"> <img src="https://img.shields.io/badge/static--site-2b2d42?style=flat-square" alt="static-site"></p>
 <p><a href="https://github.com/Arnold-RG/kingdom-life-krakow">Code</a> · <a href="https://arnold-rg.github.io/kingdom-life-krakow/">Live</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Arnold-RG/log-analyzer">log-analyzer</a></h3>
 <p>Find failed logons, brute force, lockouts, admin-group changes and sudo misuse in Windows Security logs and Linux auth logs</p>
@@ -331,8 +340,6 @@ Every public repository on this account (20), A to Z, with the languages (share 
 <p><b>Tools</b><br><img src="https://img.shields.io/badge/bash-2b2d42?style=flat-square" alt="bash"> <img src="https://img.shields.io/badge/blue--team-2b2d42?style=flat-square" alt="blue-team"> <img src="https://img.shields.io/badge/brute--force--detection-2b2d42?style=flat-square" alt="brute-force-detection"> <img src="https://img.shields.io/badge/cybersecurity-2b2d42?style=flat-square" alt="cybersecurity"> <img src="https://img.shields.io/badge/log--analysis-2b2d42?style=flat-square" alt="log-analysis"> <img src="https://img.shields.io/badge/networking-2b2d42?style=flat-square" alt="networking"> <img src="https://img.shields.io/badge/powershell-2b2d42?style=flat-square" alt="powershell"> <img src="https://img.shields.io/badge/security--tools-2b2d42?style=flat-square" alt="security-tools"></p>
 <p><a href="https://github.com/Arnold-RG/log-analyzer">Code</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Arnold-RG/network-monitor">network-monitor</a></h3>
 <p>Detect new devices joining your local network (ARP + ping sweep, known-devices baseline, logging and alerts) - PowerShell and bash</p>
@@ -340,6 +347,8 @@ Every public repository on this account (20), A to Z, with the languages (share 
 <p><b>Tools</b><br><img src="https://img.shields.io/badge/arp-2b2d42?style=flat-square" alt="arp"> <img src="https://img.shields.io/badge/bash-2b2d42?style=flat-square" alt="bash"> <img src="https://img.shields.io/badge/cybersecurity-2b2d42?style=flat-square" alt="cybersecurity"> <img src="https://img.shields.io/badge/intrusion--detection-2b2d42?style=flat-square" alt="intrusion-detection"> <img src="https://img.shields.io/badge/network--monitoring-2b2d42?style=flat-square" alt="network-monitoring"> <img src="https://img.shields.io/badge/networking-2b2d42?style=flat-square" alt="networking"> <img src="https://img.shields.io/badge/powershell-2b2d42?style=flat-square" alt="powershell"> <img src="https://img.shields.io/badge/security--tools-2b2d42?style=flat-square" alt="security-tools"></p>
 <p><a href="https://github.com/Arnold-RG/network-monitor">Code</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Arnold-RG/network-scanner">network-scanner</a></h3>
 <p>Discover live hosts on a local IPv4 subnet (ping sweep, reverse DNS, common-port check) in PowerShell and bash, plus a Cisco Packet Tracer VLAN/DHCP lab</p>
@@ -347,8 +356,6 @@ Every public repository on this account (20), A to Z, with the languages (share 
 <p><b>Tools</b><br><img src="https://img.shields.io/badge/bash-2b2d42?style=flat-square" alt="bash"> <img src="https://img.shields.io/badge/cisco--packet--tracer-2b2d42?style=flat-square" alt="cisco-packet-tracer"> <img src="https://img.shields.io/badge/cybersecurity-2b2d42?style=flat-square" alt="cybersecurity"> <img src="https://img.shields.io/badge/network--scanner-2b2d42?style=flat-square" alt="network-scanner"> <img src="https://img.shields.io/badge/networking-2b2d42?style=flat-square" alt="networking"> <img src="https://img.shields.io/badge/powershell-2b2d42?style=flat-square" alt="powershell"> <img src="https://img.shields.io/badge/security--tools-2b2d42?style=flat-square" alt="security-tools"> <img src="https://img.shields.io/badge/vlan-2b2d42?style=flat-square" alt="vlan"></p>
 <p><a href="https://github.com/Arnold-RG/network-scanner">Code</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Arnold-RG/our-money-hub">our-money-hub</a></h3>
 <p></p>
@@ -356,6 +363,8 @@ Every public repository on this account (20), A to Z, with the languages (share 
 <p><b>Tools</b><br><sub>No topics set yet</sub></p>
 <p><a href="https://github.com/Arnold-RG/our-money-hub">Code</a> · <a href="https://arnova-omh.onrender.com">Live</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Arnold-RG/peakwise">peakwise</a></h3>
 <p>Name the molecule in your mass spectrum. LC-MS/MS peaks to SMILES, in the browser.</p>
@@ -363,8 +372,6 @@ Every public repository on this account (20), A to Z, with the languages (share 
 <p><b>Tools</b><br><img src="https://img.shields.io/badge/chemistry-2b2d42?style=flat-square" alt="chemistry"> <img src="https://img.shields.io/badge/fastapi-2b2d42?style=flat-square" alt="fastapi"> <img src="https://img.shields.io/badge/github--pages-2b2d42?style=flat-square" alt="github-pages"> <img src="https://img.shields.io/badge/machine--learning-2b2d42?style=flat-square" alt="machine-learning"> <img src="https://img.shields.io/badge/mass--spectrometry-2b2d42?style=flat-square" alt="mass-spectrometry"> <img src="https://img.shields.io/badge/python-2b2d42?style=flat-square" alt="python"> <img src="https://img.shields.io/badge/typescript-2b2d42?style=flat-square" alt="typescript"></p>
 <p><a href="https://github.com/Arnold-RG/peakwise">Code</a> · <a href="https://arnold-rg.github.io/peakwise/">Live</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Arnold-RG/port-scanner">port-scanner</a></h3>
 <p>TCP connect port scanner for hosts, IP ranges and CIDR blocks with banner grabbing and CSV/JSON output - PowerShell and bash</p>
@@ -372,6 +379,8 @@ Every public repository on this account (20), A to Z, with the languages (share 
 <p><b>Tools</b><br><img src="https://img.shields.io/badge/banner--grabbing-2b2d42?style=flat-square" alt="banner-grabbing"> <img src="https://img.shields.io/badge/bash-2b2d42?style=flat-square" alt="bash"> <img src="https://img.shields.io/badge/cybersecurity-2b2d42?style=flat-square" alt="cybersecurity"> <img src="https://img.shields.io/badge/networking-2b2d42?style=flat-square" alt="networking"> <img src="https://img.shields.io/badge/port--scanner-2b2d42?style=flat-square" alt="port-scanner"> <img src="https://img.shields.io/badge/powershell-2b2d42?style=flat-square" alt="powershell"> <img src="https://img.shields.io/badge/security--tools-2b2d42?style=flat-square" alt="security-tools"> <img src="https://img.shields.io/badge/tcp-2b2d42?style=flat-square" alt="tcp"></p>
 <p><a href="https://github.com/Arnold-RG/port-scanner">Code</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Arnold-RG/ragi">ragi</a></h3>
 <p></p>
@@ -379,8 +388,6 @@ Every public repository on this account (20), A to Z, with the languages (share 
 <p><b>Tools</b><br><sub>No topics set yet</sub></p>
 <p><a href="https://github.com/Arnold-RG/ragi">Code</a> · <a href="https://arnova-ragi.onrender.com">Live</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Arnold-RG/security-hardening-checker">security-hardening-checker</a></h3>
 <p>Read-only Windows and Linux security hardening audits with PASS/WARN/FAIL results, score and exit codes</p>
@@ -388,6 +395,8 @@ Every public repository on this account (20), A to Z, with the languages (share 
 <p><b>Tools</b><br><img src="https://img.shields.io/badge/bash-2b2d42?style=flat-square" alt="bash"> <img src="https://img.shields.io/badge/cybersecurity-2b2d42?style=flat-square" alt="cybersecurity"> <img src="https://img.shields.io/badge/hardening-2b2d42?style=flat-square" alt="hardening"> <img src="https://img.shields.io/badge/linux--security-2b2d42?style=flat-square" alt="linux-security"> <img src="https://img.shields.io/badge/networking-2b2d42?style=flat-square" alt="networking"> <img src="https://img.shields.io/badge/powershell-2b2d42?style=flat-square" alt="powershell"> <img src="https://img.shields.io/badge/security--audit-2b2d42?style=flat-square" alt="security-audit"> <img src="https://img.shields.io/badge/security--tools-2b2d42?style=flat-square" alt="security-tools"></p>
 <p><a href="https://github.com/Arnold-RG/security-hardening-checker">Code</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Arnold-RG/STANS">STANS</a></h3>
 <p>Live OpenStreetMap traffic desk: Nominatim search, OSRM routing, GPS, weather, and Overpass points of interest.</p>
@@ -395,14 +404,21 @@ Every public repository on this account (20), A to Z, with the languages (share 
 <p><b>Tools</b><br><img src="https://img.shields.io/badge/github--pages-2b2d42?style=flat-square" alt="github-pages"> <img src="https://img.shields.io/badge/leaflet-2b2d42?style=flat-square" alt="leaflet"> <img src="https://img.shields.io/badge/openstreetmap-2b2d42?style=flat-square" alt="openstreetmap"> <img src="https://img.shields.io/badge/osrm-2b2d42?style=flat-square" alt="osrm"> <img src="https://img.shields.io/badge/react-2b2d42?style=flat-square" alt="react"> <img src="https://img.shields.io/badge/routing-2b2d42?style=flat-square" alt="routing"> <img src="https://img.shields.io/badge/traffic-2b2d42?style=flat-square" alt="traffic"> <img src="https://img.shields.io/badge/typescript-2b2d42?style=flat-square" alt="typescript"></p>
 <p><a href="https://github.com/Arnold-RG/STANS">Code</a> · <a href="https://arnold-rg.github.io/STANS/">Live</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Arnold-RG/study-atlas">study-atlas</a></h3>
 <p>Study curriculum for AI and data science: 10 stages, quizzes, tests, and original projects aligned to roadmap.sh.</p>
 <p><b>Languages</b><br><img src="https://img.shields.io/badge/Python%2051%25-3776AB?style=flat-square" alt="Python 51%"> <img src="https://img.shields.io/badge/JavaScript%2029%25-F7DF1E?style=flat-square" alt="JavaScript 29%"> <img src="https://img.shields.io/badge/CSS%2016%25-663399?style=flat-square" alt="CSS 16%"> <img src="https://img.shields.io/badge/HTML%204%25-E34F26?style=flat-square" alt="HTML 4%"></p>
 <p><b>Tools</b><br><img src="https://img.shields.io/badge/ai-2b2d42?style=flat-square" alt="ai"> <img src="https://img.shields.io/badge/data--science-2b2d42?style=flat-square" alt="data-science"> <img src="https://img.shields.io/badge/machine--learning-2b2d42?style=flat-square" alt="machine-learning"> <img src="https://img.shields.io/badge/python-2b2d42?style=flat-square" alt="python"> <img src="https://img.shields.io/badge/quizzes-2b2d42?style=flat-square" alt="quizzes"> <img src="https://img.shields.io/badge/roadmap-2b2d42?style=flat-square" alt="roadmap"> <img src="https://img.shields.io/badge/study-2b2d42?style=flat-square" alt="study"></p>
 <p><a href="https://github.com/Arnold-RG/study-atlas">Code</a> · <a href="https://arnold-rg.github.io/study-atlas/">Live</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Arnold-RG/vaultguard-linux">vaultguard-linux</a></h3>
+<p>An advanced Linux backup and recovery system designed for Ubuntu, featuring automated backups, SHA-256 integrity verification, archive compression, retention management, secure file restoration, systemd scheduling, and automated testing.</p>
+<p><b>Languages</b><br>-</p>
+<p><b>Tools</b><br><sub>No topics set yet</sub></p>
+<p><a href="https://github.com/Arnold-RG/vaultguard-linux">Code</a></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Arnold-RG/worldshield-soc">worldshield-soc</a></h3>
