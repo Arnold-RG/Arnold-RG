@@ -311,7 +311,7 @@ Every public repository on this account (22), A to Z, with the languages (share 
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Arnold-RG/fileops-linux">fileops-linux</a></h3>
 <p>An advanced Linux filesystem automation tool designed for Ubuntu, featuring intelligent file classification, automated organization, MIME-type detection, collision prevention, integrity verification, secure file handling, and systemd scheduling.</p>
-<p><b>Languages</b><br>-</p>
+<p><b>Languages</b><br><img src="https://img.shields.io/badge/Python%20100%25-3776AB?style=flat-square" alt="Python 100%"></p>
 <p><b>Tools</b><br><sub>No topics set yet</sub></p>
 <p><a href="https://github.com/Arnold-RG/fileops-linux">Code</a></p>
 </td>
@@ -416,7 +416,7 @@ Every public repository on this account (22), A to Z, with the languages (share 
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Arnold-RG/vaultguard-linux">vaultguard-linux</a></h3>
 <p>An advanced Linux backup and recovery system designed for Ubuntu, featuring automated backups, SHA-256 integrity verification, archive compression, retention management, secure file restoration, systemd scheduling, and automated testing.</p>
-<p><b>Languages</b><br>-</p>
+<p><b>Languages</b><br><img src="https://img.shields.io/badge/Python%20100%25-3776AB?style=flat-square" alt="Python 100%"></p>
 <p><b>Tools</b><br><sub>No topics set yet</sub></p>
 <p><a href="https://github.com/Arnold-RG/vaultguard-linux">Code</a></p>
 </td>
