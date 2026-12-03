@@ -36,7 +36,7 @@ Computer engineer working across software, Linux, data quality, IT support and c
 ## GitHub stats
 
 <div align="center">
-<img src="assets/stats.svg" alt="Arnold-RG public work: 22 public repositories, 0 stars (count as of 2 December 2026), and top languages by bytes as of 13 November 2026" width="840" height="228">
+<img src="assets/stats.svg" alt="Arnold-RG public work: 22 public repositories, 0 stars (count as of 3 December 2026), and top languages by bytes as of 13 November 2026" width="840" height="228">
 </div>
 
 ## Projects
@@ -359,9 +359,9 @@ Every public repository on this account (22), A to Z, with the languages (share 
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Arnold-RG/our-money-hub">our-money-hub</a></h3>
 <p></p>
-<p><b>Languages</b><br><img src="https://img.shields.io/badge/Python%2058%25-3776AB?style=flat-square" alt="Python 58%"> <img src="https://img.shields.io/badge/TypeScript%2039%25-3178C6?style=flat-square" alt="TypeScript 39%"> <img src="https://img.shields.io/badge/CSS%203%25-663399?style=flat-square" alt="CSS 3%"> <img src="https://img.shields.io/badge/Dockerfile%200%25-2496ED?style=flat-square" alt="Dockerfile 0%"> <img src="https://img.shields.io/badge/Shell%200%25-4EAA25?style=flat-square" alt="Shell 0%"></p>
+<p><b>Languages</b><br><img src="https://img.shields.io/badge/JavaScript%2081%25-F7DF1E?style=flat-square" alt="JavaScript 81%"> <img src="https://img.shields.io/badge/CSS%2017%25-663399?style=flat-square" alt="CSS 17%"> <img src="https://img.shields.io/badge/HTML%202%25-E34F26?style=flat-square" alt="HTML 2%"></p>
 <p><b>Tools</b><br><sub>No topics set yet</sub></p>
-<p><a href="https://github.com/Arnold-RG/our-money-hub">Code</a> · <a href="https://arnova-omh.onrender.com">Live</a></p>
+<p><a href="https://github.com/Arnold-RG/our-money-hub">Code</a> · <a href="https://arnova-omh-live.onrender.com">Live</a></p>
 </td>
 </tr>
 <tr>
@@ -384,9 +384,9 @@ Every public repository on this account (22), A to Z, with the languages (share 
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Arnold-RG/ragi">ragi</a></h3>
 <p></p>
-<p><b>Languages</b><br><img src="https://img.shields.io/badge/Python%2058%25-3776AB?style=flat-square" alt="Python 58%"> <img src="https://img.shields.io/badge/TypeScript%2039%25-3178C6?style=flat-square" alt="TypeScript 39%"> <img src="https://img.shields.io/badge/CSS%203%25-663399?style=flat-square" alt="CSS 3%"> <img src="https://img.shields.io/badge/Shell%200%25-4EAA25?style=flat-square" alt="Shell 0%"> <img src="https://img.shields.io/badge/Dockerfile%200%25-2496ED?style=flat-square" alt="Dockerfile 0%"></p>
+<p><b>Languages</b><br><img src="https://img.shields.io/badge/JavaScript%2081%25-F7DF1E?style=flat-square" alt="JavaScript 81%"> <img src="https://img.shields.io/badge/CSS%2016%25-663399?style=flat-square" alt="CSS 16%"> <img src="https://img.shields.io/badge/HTML%203%25-E34F26?style=flat-square" alt="HTML 3%"></p>
 <p><b>Tools</b><br><sub>No topics set yet</sub></p>
-<p><a href="https://github.com/Arnold-RG/ragi">Code</a> · <a href="https://arnova-ragi.onrender.com">Live</a></p>
+<p><a href="https://github.com/Arnold-RG/ragi">Code</a> · <a href="https://arnova-ragi-live.onrender.com">Live</a></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Arnold-RG/security-hardening-checker">security-hardening-checker</a></h3>
