@@ -36,7 +36,7 @@ Computer engineer working across software, Linux, data quality, IT support and c
 ## GitHub stats
 
 <div align="center">
-<img src="assets/stats.svg" alt="Arnold-RG public work: 22 public repositories, 0 stars (count as of 5 December 2026), and top languages by bytes as of 13 November 2026" width="840" height="228">
+<img src="assets/stats.svg" alt="Arnold-RG public work: 22 public repositories, 0 stars (count as of 6 December 2026), and top languages by bytes as of 13 November 2026" width="840" height="228">
 </div>
 
 ## Projects
@@ -256,7 +256,7 @@ Every public repository on this account (22), A to Z, with the languages (share 
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Arnold-RG/2daymovie">2daymovie</a></h3>
 <p>2DayMovie: a Netflix-style site to watch full movies, series, kids' shows, cartoons and nature documentaries free through official YouTube embeds, plus upcoming trailers.</p>
-<p><b>Languages</b><br><img src="https://img.shields.io/badge/HTML%2061%25-E34F26?style=flat-square" alt="HTML 61%"> <img src="https://img.shields.io/badge/Python%2022%25-3776AB?style=flat-square" alt="Python 22%"> <img src="https://img.shields.io/badge/JavaScript%2010%25-F7DF1E?style=flat-square" alt="JavaScript 10%"> <img src="https://img.shields.io/badge/CSS%207%25-663399?style=flat-square" alt="CSS 7%"> <img src="https://img.shields.io/badge/Dockerfile%200%25-2496ED?style=flat-square" alt="Dockerfile 0%"></p>
+<p><b>Languages</b><br><img src="https://img.shields.io/badge/HTML%2073%25-E34F26?style=flat-square" alt="HTML 73%"> <img src="https://img.shields.io/badge/Python%2020%25-3776AB?style=flat-square" alt="Python 20%"> <img src="https://img.shields.io/badge/JavaScript%205%25-F7DF1E?style=flat-square" alt="JavaScript 5%"> <img src="https://img.shields.io/badge/CSS%202%25-663399?style=flat-square" alt="CSS 2%"> <img src="https://img.shields.io/badge/Dockerfile%200%25-2496ED?style=flat-square" alt="Dockerfile 0%"></p>
 <p><b>Tools</b><br><img src="https://img.shields.io/badge/docker-2b2d42?style=flat-square" alt="docker"> <img src="https://img.shields.io/badge/flask-2b2d42?style=flat-square" alt="flask"> <img src="https://img.shields.io/badge/github--pages-2b2d42?style=flat-square" alt="github-pages"> <img src="https://img.shields.io/badge/movies-2b2d42?style=flat-square" alt="movies"> <img src="https://img.shields.io/badge/netflix--style-2b2d42?style=flat-square" alt="netflix-style"> <img src="https://img.shields.io/badge/python-2b2d42?style=flat-square" alt="python"> <img src="https://img.shields.io/badge/render-2b2d42?style=flat-square" alt="render"> <img src="https://img.shields.io/badge/static--site-2b2d42?style=flat-square" alt="static-site"></p>
 <p><a href="https://github.com/Arnold-RG/2daymovie">Code</a> · <a href="https://twodaymovie-site.onrender.com">Live</a></p>
 </td>
@@ -359,7 +359,7 @@ Every public repository on this account (22), A to Z, with the languages (share 
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Arnold-RG/our-money-hub">our-money-hub</a></h3>
 <p></p>
-<p><b>Languages</b><br><img src="https://img.shields.io/badge/JavaScript%2081%25-F7DF1E?style=flat-square" alt="JavaScript 81%"> <img src="https://img.shields.io/badge/CSS%2017%25-663399?style=flat-square" alt="CSS 17%"> <img src="https://img.shields.io/badge/HTML%202%25-E34F26?style=flat-square" alt="HTML 2%"></p>
+<p><b>Languages</b><br><img src="https://img.shields.io/badge/TypeScript%2075%25-3178C6?style=flat-square" alt="TypeScript 75%"> <img src="https://img.shields.io/badge/CSS%2017%25-663399?style=flat-square" alt="CSS 17%"> <img src="https://img.shields.io/badge/Python%206%25-3776AB?style=flat-square" alt="Python 6%"> <img src="https://img.shields.io/badge/JavaScript%201%25-F7DF1E?style=flat-square" alt="JavaScript 1%"> <img src="https://img.shields.io/badge/HTML%200%25-E34F26?style=flat-square" alt="HTML 0%"></p>
 <p><b>Tools</b><br><sub>No topics set yet</sub></p>
 <p><a href="https://github.com/Arnold-RG/our-money-hub">Code</a> · <a href="https://arnova-omh-live.onrender.com">Live</a></p>
 </td>
@@ -384,7 +384,7 @@ Every public repository on this account (22), A to Z, with the languages (share 
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Arnold-RG/ragi">ragi</a></h3>
 <p></p>
-<p><b>Languages</b><br><img src="https://img.shields.io/badge/JavaScript%2081%25-F7DF1E?style=flat-square" alt="JavaScript 81%"> <img src="https://img.shields.io/badge/CSS%2016%25-663399?style=flat-square" alt="CSS 16%"> <img src="https://img.shields.io/badge/HTML%203%25-E34F26?style=flat-square" alt="HTML 3%"></p>
+<p><b>Languages</b><br><img src="https://img.shields.io/badge/JavaScript%2087%25-F7DF1E?style=flat-square" alt="JavaScript 87%"> <img src="https://img.shields.io/badge/CSS%2012%25-663399?style=flat-square" alt="CSS 12%"> <img src="https://img.shields.io/badge/HTML%201%25-E34F26?style=flat-square" alt="HTML 1%"></p>
 <p><b>Tools</b><br><sub>No topics set yet</sub></p>
 <p><a href="https://github.com/Arnold-RG/ragi">Code</a> · <a href="https://arnova-ragi-live.onrender.com">Live</a></p>
 </td>
