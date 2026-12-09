@@ -36,7 +36,7 @@ Computer engineer working across software, Linux, data quality, IT support and c
 ## GitHub stats
 
 <div align="center">
-<img src="assets/stats.svg" alt="Arnold-RG public work: 22 public repositories, 0 stars (count as of 8 December 2026), and top languages by bytes as of 13 November 2026" width="840" height="228">
+<img src="assets/stats.svg" alt="Arnold-RG public work: 23 public repositories, 0 stars (count as of 9 December 2026), and top languages by bytes as of 13 November 2026" width="840" height="228">
 </div>
 
 ## Projects
@@ -249,7 +249,7 @@ A curated selection of open, non-Dependabot pull requests on public project repo
 
 <!-- REPO-INDEX:START -->
 
-Every public repository on this account (22), A to Z, with the languages (share of code, from GitHub) and tools (repository topics) each one uses. Updated automatically.
+Every public repository on this account (23), A to Z, with the languages (share of code, from GitHub) and tools (repository topics) each one uses. Updated automatically.
 
 <table>
 <tr>
@@ -414,12 +414,21 @@ Every public repository on this account (22), A to Z, with the languages (share 
 </tr>
 <tr>
 <td width="50%" valign="top">
+<h3><a href="https://github.com/Arnold-RG/uzi-collections-demo">uzi-collections-demo</a></h3>
+<p>Unofficial concept website demo for UZI Collections, a Kigali clothing store and design studio in Kicukiro, by Arnova Group.</p>
+<p><b>Languages</b><br><img src="https://img.shields.io/badge/CSS%2037%25-663399?style=flat-square" alt="CSS 37%"> <img src="https://img.shields.io/badge/HTML%2036%25-E34F26?style=flat-square" alt="HTML 36%"> <img src="https://img.shields.io/badge/JavaScript%2026%25-F7DF1E?style=flat-square" alt="JavaScript 26%"></p>
+<p><b>Tools</b><br><img src="https://img.shields.io/badge/clothing--store-2b2d42?style=flat-square" alt="clothing-store"> <img src="https://img.shields.io/badge/concept--demo-2b2d42?style=flat-square" alt="concept-demo"> <img src="https://img.shields.io/badge/css-2b2d42?style=flat-square" alt="css"> <img src="https://img.shields.io/badge/fashion-2b2d42?style=flat-square" alt="fashion"> <img src="https://img.shields.io/badge/github--pages-2b2d42?style=flat-square" alt="github-pages"> <img src="https://img.shields.io/badge/html-2b2d42?style=flat-square" alt="html"> <img src="https://img.shields.io/badge/kigali-2b2d42?style=flat-square" alt="kigali"> <img src="https://img.shields.io/badge/rwanda-2b2d42?style=flat-square" alt="rwanda"></p>
+<p><a href="https://github.com/Arnold-RG/uzi-collections-demo">Code</a> · <a href="https://arnold-rg.github.io/uzi-collections-demo/">Live</a></p>
+</td>
+<td width="50%" valign="top">
 <h3><a href="https://github.com/Arnold-RG/vaultguard-linux">vaultguard-linux</a></h3>
 <p>An advanced Linux backup and recovery system designed for Ubuntu, featuring automated backups, SHA-256 integrity verification, archive compression, retention management, secure file restoration, systemd scheduling, and automated testing.</p>
 <p><b>Languages</b><br><img src="https://img.shields.io/badge/Python%20100%25-3776AB?style=flat-square" alt="Python 100%"></p>
 <p><b>Tools</b><br><sub>No topics set yet</sub></p>
 <p><a href="https://github.com/Arnold-RG/vaultguard-linux">Code</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Arnold-RG/worldshield-soc">worldshield-soc</a></h3>
 <p>WorldShield SOC: global cyber threat dashboard built from real public feeds, with an AI SOC analyst and automated ops</p>
